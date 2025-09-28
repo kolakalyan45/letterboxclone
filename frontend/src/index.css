@@ -1,0 +1,121 @@
+@import "tailwindcss";
+
+:root {
+  --bg: #171616;
+  --navbar: #1A1A1A;
+  --card: #212121;
+  --text-primary: #E0E0E0;
+  --text-secondary: #A8A8A8;
+  --accent: #32CD32;
+  --hover: #00B4D8;
+  --star: #FFD700;
+  --error: #FF4C4C;
+  
+  --success: #28A745;
+  --border: #333333;
+}
+:root {
+
+  --font-xs: 0.75rem;    /* 12px */
+  --font-sm: 0.875rem;   /* 14px */
+  --font-base: 1rem;     /* 16px */
+  --font-md: 1.125rem;   /* 18px */
+  --font-lg: 1.25rem;    /* 20px */
+  --font-xl: 1.5rem;     /* 24px */
+  --font-2xl: 2rem;      /* 32px */
+  --font-3xl: 2.5rem;    /* 40px */
+  --font-hero: 3rem;     /* 48px */
+}
+
+
+@media (min-width: 480px) {
+  :root {
+    --font-base: 1.0625rem;   /* ~17px */
+    --font-md: 1.25rem;
+    --font-lg: 1.375rem;
+    --font-xl: 1.75rem;
+    --font-2xl: 2.25rem;
+    --font-3xl: 2.75rem;
+    --font-hero: 3.5rem;
+  }
+}
+
+@media (min-width: 768px) {
+  :root {
+    --font-base: 1.125rem;  /* 18px */
+    --font-md: 1.375rem;
+    --font-lg: 1.5rem;
+    --font-xl: 2rem;
+    --font-2xl: 2.5rem;
+    --font-3xl: 3rem;
+    --font-hero: 4rem;
+  }
+}
+
+
+@media (min-width: 1024px) {
+  :root {
+    --font-base: 1.25rem;  /* 20px */
+    --font-md: 1.5rem;
+    --font-lg: 1.75rem;
+    --font-xl: 2.25rem;
+    --font-2xl: 3rem;
+    --font-3xl: 3.5rem;
+    --font-hero: 4.5rem;
+  }
+}
+
+
+body {
+  background-color: var(--bg);
+  color: var(--text-primary);
+}
+
+h1 {
+  font-size: var(--font-hero);
+  
+  color:  #E0E0E0;
+}
+
+h2 {
+  font-size: var(--font-2xl);
+}
+
+h3 {
+  font-size: var(--font-xl);
+   color:  #E0E0E0;
+}
+
+h4 {
+  font-size: var(--font-md);
+   color:  #E0E0E0;
+}
+p {
+  font-size: var(--font-base);
+}
+
+.small {
+  font-size: var(--font-sm);
+}
+.lis{
+    font-size: var(--font-xl);
+}
+.sections li{
+cursor: pointer;
+
+}
+.sections li:hover{
+    color: var(--hover);
+}
+
+.img_hover {
+  border-width: 3px;
+  border-style: solid;
+  border-color: transparent;
+ 
+  transition: all 300ms;
+}
+
+.img_hover:hover {
+  border-color: #00B4D8;
+}

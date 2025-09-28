@@ -1,0 +1,9 @@
+.profile_content{
+      height: 140px;
+}
+
+@media (max-width:768px) {
+   .profile_content{
+      height: auto;
+}
+}

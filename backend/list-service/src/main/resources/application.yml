@@ -1,0 +1,26 @@
+server:
+  port: 8500
+
+spring:
+  application:
+    name: list-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/leeterboxd_myList
+    username: root
+    password: rakhi
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+    instance-id: ${spring.application.name}:${server.port}

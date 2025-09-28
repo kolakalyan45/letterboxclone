@@ -1,0 +1,23 @@
+server:
+  port: 8200
+
+spring:
+  application:
+    name: authorization-service
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+
+  instance:
+    prefer-ip-address: true
+    hostname: localhost
+    instance-id: ${spring.application.name}:${server.port}
+
+logging:
+  level:
+    com.letterboxd.authorization_service.authProxy: DEBUG
+    feign: DEBUG

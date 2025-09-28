@@ -1,0 +1,110 @@
+.centerpage {
+  position: relative;
+  width: 100%;
+  height: auto;
+}
+
+.cover-image {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.overlay {
+  
+  background-color: rgba(0, 0, 0, 0.8); /* Semi-transparent black */
+ 
+  
+}
+/* | Breakpoint | Prefix | Min Width  |
+| ---------- | ------ | ---------- |
+| `sm`       | `sm:`  | **640px**  |
+| `md`       | `md:`  | **768px**  |
+| `lg`       | `lg:`  | **1024px** |
+| `xl`       | `xl:`  | **1280px** |
+| `2xl`      | `2xl:` | **1536px** | */
+.statbtn{
+    background-color: var(--success);
+    padding: 10px;
+    border-radius: 10px;
+   
+}
+.mine:hover{
+    border:  #00B4D8;
+}
+.reviewslist li{
+  border-bottom: 1px solid black;
+}
+
+.content-wrap{
+    width: 950px;
+}
+.listimages ul li {
+   margin-right: -20px;
+   width: 70px !important;
+   height: 105px !important;
+}
+.listimages img{
+
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+ 
+
+}
+.footer_wrap{
+    display: flex;
+    align-items: flex-start;
+ 
+    gap: 10px;
+
+    
+}
+.footer_wrap ul li{
+   font-size: var(--font-base);
+   margin-top: 10px;
+
+}
+.footer_wrap ul li:hover{
+  color:  #00B4D8   ;
+  cursor: pointer;
+}
+
+@media (max-width:1024px) {
+    .content-wrap{
+    width: 100%;
+}
+}
+@media (max-width:480px) {
+   .center-sec h3{
+    font-size: 20px;
+   }
+}
+@media (max-width:640px) {
+ .listimages ul li {
+   margin-right: -20px;
+   width: 100% !important;
+   height:100% !important;
+}
+ .listimages ul  {
+  
+}
+
+}
+
+.myborder{
+  border-bottom: 1px solid gray;
+}
+.hoverstyle {
+  border-radius: 1px;
+  border: 3px solid transparent;  /* ✅ valid: sets width + style + transparent color */
+  transition: all 300ms;
+}
+
+.hoverstyle:hover {
+  border-color: #00B4D8;          /* ✅ only changing color */
+}
+.eachtrendlist span{
+  font-size: 12px;
+ 
+}

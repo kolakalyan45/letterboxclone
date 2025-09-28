@@ -1,0 +1,45 @@
+server:
+  port: 8100
+
+spring:
+  application:
+    name: AUTHENTICATION-SERVICE
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/leeterboxd_users
+    username: root
+    password: rakhi
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+   
+
+  mail:
+    host: smtp.gmail.com
+    port: 587
+    username: kalyankola71@gmail.com
+    password: htri gmgq cmof qaev
+    default-encoding: UTF-8
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+eureka:
+  client:
+    register-with-eureka: true
+    fetch-registry: true
+    service-url:
+      defaultZone: http://localhost:8761/eureka
+  instance:                        # ✅ FIXED: correctly at same level as client
+    prefer-ip-address: true
+    hostname: localhost
+    instance-id: ${spring.application.name}:${server.port}
+
+logging:
+  level:
+    com.letterboxd.authorization_service.authProxy: DEBUG
+    feign: DEBUG
